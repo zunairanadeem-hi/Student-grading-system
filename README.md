@@ -26,4 +26,4 @@
 
 1. Clone the repository:
    ```bash
-git clone https://github.com/zunairanadeemhi/Student-grading-system.git
+git clone https://github.com/zunairanadeem-hi/Student-grading-system.git
